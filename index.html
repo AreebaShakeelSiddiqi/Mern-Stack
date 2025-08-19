@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Product Page</title>
+
+  <link rel="stylesheet" href="style.css" />
+
+  <style>
+    img {
+      width: 400px;
+      height: auto;
+      display: block;
+    }
+  </style>
+
+</head>
+<body>
+  <header class="header">
+    <h1>Electronics</h1>
+  </header>
+
+  <main>
+    
+    <section class="gallery">
+      
+      <img id="mainImage" src="headphone.jpg" alt="Product" />
+
+      <div class="thumbs">
+        <img 
+          src="headphone.jpg" 
+          data-src="headphone.jpg" 
+          data-name="Wireless Headphones" 
+          data-price="Rs 8,640" 
+          data-desc="High quality sound, long battery life, and modern design." 
+          alt="thumb1" 
+        />
+        <img 
+          src="smart watch.jpg" 
+          data-src="smart watch.jpg" 
+          data-name="Smart Watch" 
+          data-price="Rs.1,099" 
+          data-desc="Track fitness, receive notifications, and enjoy stylish comfort." 
+          alt="thumb2" 
+        />
+        <img 
+          src="bluetooth speaker.jpg" 
+          data-src="bluetooth speaker.jpg" 
+          data-name="Bluetooth Speaker" 
+          data-price="Rs 11,500" 
+          data-desc="Portable speaker with deep bass and waterproof design." 
+          alt="thumb3" 
+        />
+
+        <img
+        src="laptop.jpg" 
+          data-src="laptop.jpg" 
+          data-name="laptop" 
+          data-price="Rs 115,000" 
+          data-desc="Dell Latitude 12 5285 Laptop - 
+          Core i5 7th Generation - 12.3 inch FHD Display - 
+          RAM 8GB LPDDR3 1866MHz - 256GB NVME SSD - Windows 10 Professional (Non-Touch)" 
+          alt="thumb4" 
+        />
+      </div>
+    </section>
+
+    <section class="details">
+      <h2 id="productName">Wireless Headphones</h2>
+      <p class="price" id="productPrice">Rs8,640</p>
+      <p id="description">High quality sound, long battery life, and modern design.</p>
+
+      <label>Color:
+        <select id="color">
+          <option>Black</option>
+          <option>White</option>
+          <option>Blue</option>
+        </select>
+      </label>
+
+      <div class="quantity">
+        <button id="decrease">-</button>
+        <input id="qty" type="number" value="1" min="1" />
+        <button id="increase">+</button>
+      </div>
+
+      
+      <button id="addToCart">Add to Cart</button>
+    </section>
+  </main>
+
+  <div id="notification" class="notification"></div>
+
+  <script src="script.js"></script>
+</body>
+</html>

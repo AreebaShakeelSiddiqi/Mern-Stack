@@ -1,0 +1,113 @@
+body {
+  font-family: Arial;
+  margin: 0;
+  padding: 0;
+  background: white;
+}
+
+.header {
+  background: black;
+  color: white;
+  padding: 1rem;
+  text-align: center;
+}
+
+main {
+  padding: 1rem;
+  display : flex;
+  justify-content: center;
+  align-items: center;
+  
+
+}
+
+.gallery, .details {
+  background: white;
+  margin-bottom: 1rem;
+  padding: 1rem;
+  border-radius: 8px;
+  
+}
+
+.gallery img {
+  max-width: 100%;
+  display: block;
+  margin-bottom: 0.5rem;
+  border-radius: 8px;
+
+}
+
+.thumbs img {
+  width: 100px;
+  margin-right: 0.5rem;
+  cursor: pointer;
+  border: 2px solid transparent;
+}
+
+.thumbs img:hover {
+  border-color: blue;
+}
+
+.price {
+  font-size: 1.2rem;
+  color: blue;
+  font-weight: bold;
+}
+
+.quantity {
+  margin: 1rem;
+}
+.quantity button {
+  width: 30px;
+  height: 30px;
+}
+
+button {
+  background: rgb(77, 77, 237);
+  color: rgb(255, 255, 255);
+  border: none;
+  padding: 0.5rem 1rem;
+  border-radius: 5px;
+  cursor: pointer;
+}
+button:hover {
+  background: rgb(10, 10, 98);
+}
+
+.thumbs {
+  display: flex;         
+  gap: 15px;             
+  margin-top: 20px;
+}
+
+.thumbs img {
+  width: 120px; 
+  height: auto;   
+  cursor: pointer;
+  border-radius: 8px;
+}
+
+.notification {
+  position: fixed;        
+  bottom: 10px;           
+  left: 50%;    
+  transform: translateX(-50%); 
+  
+  background: black;      
+  color: white;           
+  padding: 10px 15px;     
+  border-radius: 5px;    
+  
+  opacity: 0;             
+  visibility: hidden;    
+  transition: 0.5s;       
+}
+
+.notification.show {
+  opacity: 1;             
+  visibility: visible;    
+}
+
+#description {
+  white-space: pre-line;
+}
